@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Year Together</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            position: relative;
+            overflow-x: hidden;
+            overflow-y: auto;
+        }
+
+        body::before {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            top: -100px;
+            left: -100px;
+            animation: float 20s infinite ease-in-out;
+        }
+
+        body::after {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50%;
+            bottom: -150px;
+            right: -150px;
+            animation: float 25s infinite ease-in-out reverse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0); }
+            50% { transform: translate(50px, 50px); }
+        }
+
+        .container {
+            max-width: 800px;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 30px;
+            padding: 60px 50px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            position: relative;
+            z-index: 1;
+            animation: fadeIn 1s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .heart {
+            text-align: center;
+            font-size: 60px;
+            margin-bottom: 20px;
+            animation: heartbeat 1.5s infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            25% { transform: scale(1.1); }
+            50% { transform: scale(1); }
+        }
+
+        h1 {
+            text-align: center;
+            color: #667eea;
+            font-size: 42px;
+            margin-bottom: 40px;
+            font-weight: 400;
+            letter-spacing: 2px;
+        }
+
+        .poem {
+            text-align: center;
+            font-style: italic;
+            color: #555;
+            font-size: 20px;
+            line-height: 1.8;
+            margin-bottom: 50px;
+            padding: 30px;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1));
+            border-radius: 15px;
+            border-left: 4px solid #667eea;
+        }
+
+        .message {
+            color: #444;
+            font-size: 18px;
+            line-height: 1.9;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .message p {
+            margin-bottom: 15px;
+        }
+
+        .highlight {
+            color: #764ba2;
+            font-weight: 600;
+        }
+
+        .sparkle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: white;
+            border-radius: 50%;
+            animation: sparkle 3s infinite;
+            opacity: 0;
+        }
+
+        @keyframes sparkle {
+            0%, 100% { opacity: 0; }
+            50% { opacity: 1; }
+        }
+
+        .sparkle:nth-child(1) { top: 10%; left: 15%; animation-delay: 0s; }
+        .sparkle:nth-child(2) { top: 20%; right: 20%; animation-delay: 1s; }
+        .sparkle:nth-child(3) { bottom: 15%; left: 25%; animation-delay: 2s; }
+        .sparkle:nth-child(4) { bottom: 25%; right: 15%; animation-delay: 1.5s; }
+    </style>
+</head>
+<body>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    
+    <div class="container">
+        <div class="heart">💕</div>
+        <h1>One Year Together</h1>
+        
+        <div class="poem">
+            Three hundred sixty-five days we've shared,<br>
+            Through every moment, we've truly cared.<br>
+            Some call it wasted, but I see it clear,<br>
+            The year we grew most, my love, my dear.<br>
+            <br>
+            Through storms and sunshine, hand in hand,<br>
+            Together we learned to understand.<br>
+            Mistakes were made, some great, some small,<br>
+            But side by side, we conquered all.<br>
+            <br>
+            Fights came and went, trust bent and swayed,<br>
+            Yet here we stand, stronger, not afraid.<br>
+            I'm proud of us, but prouder still of you,<br>
+            Of how you've grown, stable and true.<br>
+            <br>
+            I love you now, I always will,<br>
+            Through every valley, every hill.<br>
+            Here's to more years, more memories to make,<br>
+            Forever together, for love's sweet sake.
+        </div>
+
+        <div class="message">
+            <p><span class="highlight">1 year together.</span></p>
+            <p>Some might call it a wasted year but I call it the year we grew the most.</p>
+            <p>We both made mistakes. Some small, some terrible. But we got through them together. I am not only proud of us, but also proud of you. You got so much better. So much more stable. We grew together so much. I love you. And I always will.</p>
+            <p>We often fought. We broke each other's trust. We still stayed together. I love you. And I hope to spend many more years with you.</p>
+        </div>
+    </div>
+</body>
+</html>
